@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-satoshi: "Satoshi", sans-serif;
+  
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-highlight: var(--primary-highlight);
+  --color-error: var(--error);
+  
+  --radius-sm: 0.5rem;
+  --radius-md: 0.9rem;
+  --radius-lg: 1.2rem;
+  --radius-full: 999px;
+  
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.09);
+}
+
+@layer base {
+  :root {
+    --bg: #f7f6f2;
+    --surface: #f9f8f5;
+    --surface-2: #fbfbf9;
+    --border: #d4d1ca;
+    --text: #28251d;
+    --text-muted: #6d6a63;
+    --primary: #01696f;
+    --primary-hover: #0c4e54;
+    --primary-highlight: #cedcd8;
+    --error: #a12c7b;
+  }
+
+  .dark {
+    --bg: #171614;
+    --surface: #1c1b19;
+    --surface-2: #201f1d;
+    --border: #393836;
+    --text: #e2dfda;
+    --text-muted: #a19d97;
+    --primary: #4f98a3;
+    --primary-hover: #227f8b;
+    --primary-highlight: #313b3b;
+    --error: #d163a7;
+    --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.35);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-bg text-text font-satoshi min-h-screen;
+    background: radial-gradient(circle at top, rgba(79, 152, 163, 0.14), transparent 32%), var(--bg);
+  }
+}
+
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap');
+

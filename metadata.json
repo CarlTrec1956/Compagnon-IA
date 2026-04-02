@@ -1,0 +1,5 @@
+{
+  "name": "Compagnon IA Mobile",
+  "description": "Un compagnon robotique interactif optimisé pour mobile avec personnalités multiples, humeurs, voix et chat IA.",
+  "requestFramePermissions": ["microphone"]
+}

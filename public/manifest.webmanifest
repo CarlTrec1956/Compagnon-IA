@@ -1,0 +1,21 @@
+{
+  "name": "Compagnon IA Mobile",
+  "short_name": "Compagnon IA",
+  "description": "Un compagnon robotique interactif optimisé pour mobile.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#171614",
+  "theme_color": "#171614",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/robot/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/seed/robot/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
